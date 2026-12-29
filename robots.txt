@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ysofficial-world.github.io/doc_world/sitemap.xml
